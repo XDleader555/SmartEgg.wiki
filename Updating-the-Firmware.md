@@ -1,6 +1,6 @@
 ## Installing prerequisites
 1. Download and install python 3: https://www.python.org/<br>
-During setup, make sure to add python to PATH<br>
+During setup, make sure to add python to PATH, otherwise the next command may not work.<br>
 <img src="https://github.com/XDleader555/SmartEgg/raw/master/Resources/Python%20Path.jpg" width="384"><br>
 2. Open cmd.exe and run ```pip install esptool```<br>
 
