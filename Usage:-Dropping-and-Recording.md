@@ -27,10 +27,13 @@ The SmartEgg requires a client to connect and start the recording. Devices, such
 
 ### FAQ
 Q. The webpage alerted me that it failed to load the drop data and the status says disconnected\
-A. Unplug the battery, plug it back in, and try reloading the webpage again.
+A. Ensure that you're on v2.1.5 or higher. Unplug the battery, plug it back in, and try reloading the webpage again.
 
 Q. The webpage alerted me of an internal server error and the status says disconnected.\
 A. Reload the webpage. An unexpected software reset was detected.
 
 Q. The webpage alerted me that it failed to start recording.\
 A. Try deleting all the drops (Starting from the rightmost drop).
+
+Q. The webpage is stuck on starting the recording and the light does not start blinking.\
+A. Try reloading the webpage.
