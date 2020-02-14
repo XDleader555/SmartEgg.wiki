@@ -1,8 +1,10 @@
 ## Installing prerequisites
-1. Download and install python 3: https://www.python.org/<br>
+1. Download and install the SiLabs CP2104 Driver:\
+https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+2. Download and install python 3: https://www.python.org/<br>
 During setup, make sure to add python to PATH, otherwise the next command may not work.<br>
 <img src="https://github.com/XDleader555/SmartEgg/raw/master/Resources/Python%20Path.jpg" width="384"><br>
-2. Open cmd.exe and run ```pip install esptool```<br>
+3. Open cmd.exe and run ```pip install esptool```<br>
 
 ## Running the firmware updater
 1. Download the latest ```Release.X.X.X.zip``` from the release page:<br>
